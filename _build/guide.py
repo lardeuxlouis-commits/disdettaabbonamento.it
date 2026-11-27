@@ -215,7 +215,7 @@ GUIDE = [
 {
 "slug": "prescrizione-bollette",
 "pubblica_dal": "2026-11-07",
-"title": "Prescrizione bollette dopo 2 anni: luce, gas e acqua, come contestare (2026)",
+"title": "Prescrizione bollette dopo 2 anni: come contestare (2026)",
 "h1": "Prescrizione delle bollette dopo 2 anni: come far valere il diritto",
 "desc": "Luce, gas e acqua: gli importi per consumi di oltre 2 anni prima si prescrivono, ma devi contestarli per iscritto. Date, regole e modello di lettera.",
 "cats": ["energia"],
@@ -224,7 +224,7 @@ GUIDE = [
 {
 "slug": "perdita-occulta-acqua",
 "pubblica_dal": "2026-11-09",
-"title": "Perdita occulta d'acqua: rimborso in bolletta, cosa fare e modello di richiesta (2026)",
+"title": "Perdita occulta acqua: rimborso in bolletta e modello (2026)",
 "h1": "Perdita occulta d'acqua: come chiedere la riduzione della bolletta",
 "desc": "Bolletta dell'acqua altissima per una perdita nascosta? Le tutele minime ARERA, i tempi per segnalarla, i documenti da preparare e un modello di richiesta.",
 "cats": ["energia"],

@@ -681,6 +681,8 @@ def brand_page(b, peers):
     if len(title) > 62: title = title.replace(n, breve)
     if len(title) > 62: title = title.replace(f" ({anno})", "")
     if len(title) > 62: title = f"Disdetta {breve}: PEC e lettera ({anno})" if lettera else f"Disdetta {breve}: come annullare ({anno})"
+    # 27/11 : titres uniques quand deux fiches de la même marque donnaient le même titre une fois raccourci
+    title = {"optima-italia-energia": f"Disdetta Optima luce e gas: PEC, indirizzo e modulo ({anno})", "optima-italia": f"Disdetta Optima telefono e internet: PEC e modulo ({anno})"}.get(b["slug"], title)
     if len(desc) > 160: desc = desc.replace(n, breve)
     if len(desc) > 160:
         desc = (f"Come disdire {breve}: PEC, raccomandata, preavviso e costi verificati. Genera gratis la lettera di disdetta pronta da inviare."
