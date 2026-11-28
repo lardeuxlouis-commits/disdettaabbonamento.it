@@ -2,3 +2,4 @@
 __pycache__/
 _marketing/
 _serveur/
+_build/*backup*
