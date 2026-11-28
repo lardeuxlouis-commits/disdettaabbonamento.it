@@ -740,12 +740,16 @@
 "d": "2026-11-14"
 },
 "/guide/": {
-"h": "f749add0a02ab7ba",
-"d": "2026-11-09"
+"h": "e5daf2ef2a299972",
+"d": "2026-11-28"
+},
+"/guide/abbonamenti-indesiderati-sim/": {
+"h": "b8d84123ea8b173d",
+"d": "2026-11-28"
 },
 "/guide/come-inviare-una-pec/": {
-"h": "f6d4ddb0f807d01a",
-"d": "2026-11-15"
+"h": "2772e6dbca2330ae",
+"d": "2026-11-28"
 },
 "/guide/disdetta-assicurazione-auto/": {
 "h": "4dc18fff6fef46ba",
@@ -767,17 +771,21 @@
 "h": "c7bb16adfdb4f92f",
 "d": "2026-11-04"
 },
+"/guide/fac-simile-lettera-disdetta/": {
+"h": "1ee71accc04e5f5f",
+"d": "2026-11-28"
+},
 "/guide/inviare-pec-senza-casella/": {
 "h": "9fb0bacbd3a62e1b",
 "d": "2026-11-15"
 },
 "/guide/legge-bersani-disdetta/": {
-"h": "594cae3bd7779aa0",
-"d": "2026-10-27"
+"h": "7b60a7adaf8768c0",
+"d": "2026-11-28"
 },
 "/guide/operatore-non-risponde-disdetta/": {
-"h": "3fcf8febba7c7ecb",
-"d": "2026-11-15"
+"h": "1a259771e33ffac8",
+"d": "2026-11-28"
 },
 "/guide/pec-gratuita/": {
 "h": "1bc277909aa50b5d",

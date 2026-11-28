@@ -19,7 +19,7 @@ GUIDE = [
 <p>Possono restare a tuo carico i costi di disattivazione dichiarati nella trasparenza tariffaria dell'operatore e, se hai aderito a un'offerta promozionale con vincolo, la restituzione degli sconti ricevuti o le rate residue di un apparato acquistato a rate. Controlla sempre la sezione «Trasparenza tariffaria» del sito dell'operatore: è lì che questi importi devono essere pubblicati.</p>
 <h2>Come esercitare il recesso</h2>
 <ol><li>Trova l'indirizzo PEC o postale corretto nella scheda del tuo operatore.</li>
-<li>Prepara una lettera che citi la Legge 40/2007, il tuo codice cliente e il numero di linea.</li>
+<li>Prepara una lettera che citi la Legge 40/2007, il tuo codice cliente e il numero di linea. Puoi partire dal nostro <a href="/guide/fac-simile-lettera-disdetta/">fac simile di lettera di disdetta</a>.</li>
 <li>Inviala via PEC o con raccomandata A/R e conserva la ricevuta.</li>
 <li>Restituisci il modem o il decoder se previsto, entro i termini indicati dall'operatore.</li></ol>
 <h2>Se l'operatore non rispetta la legge</h2>
@@ -40,7 +40,7 @@ GUIDE = [
 <li>L'indirizzo PEC dell'operatore, che trovi nella sua scheda.</li>
 <li>La lettera di disdetta firmata, in PDF, e la copia del documento d'identità.</li></ul>
 <h2>I passaggi</h2>
-<ol><li>Genera la lettera con i tuoi dati e salvala in PDF.</li>
+<ol><li>Genera la lettera con i tuoi dati e salvala in PDF. Se il tuo operatore non è nelle schede, usa il <a href="/guide/fac-simile-lettera-disdetta/">fac simile di lettera di disdetta</a>.</li>
 <li>Firmala, a mano e scansionata oppure con firma digitale se l'operatore la richiede.</li>
 <li>Dalla tua casella PEC scrivi all'indirizzo PEC dell'operatore, con oggetto «Disdetta contratto n. …».</li>
 <li>Allega la lettera e il documento d'identità e invia.</li>
@@ -146,6 +146,7 @@ GUIDE = [
 <li><strong>Banche e carte:</strong> Arbitro Bancario Finanziario, dopo il reclamo alla banca.</li></ul>
 <h2>Conserva tutto</h2>
 <p>Lettera, ricevute di invio e consegna, fatture contestate: sono le prove che ti serviranno in ogni fase.</p>
+<p>Addebiti sul credito per servizi premium mai chiesti? Leggi come <a href="/guide/abbonamenti-indesiderati-sim/">disattivare e bloccare gli abbonamenti indesiderati sulla SIM</a>.</p>
 """},
 {
 "slug": "restituzione-modem-decoder",
@@ -237,5 +238,113 @@ GUIDE = [
 "desc": "Senza casella PEC non puoi inviarla da solo. Le strade reali: aprirne una, farla inviare con delega o affidarla a un servizio che te la invia con le ricevute.",
 "cats": ["telefonia", "tv-streaming", "energia", "assicurazioni", "palestre", "altri-servizi"],
 "body": "\n<p class=\"lead\">Risposta breve: una PEC può partire solo da una casella PEC, quindi senza una casella non puoi inviarla da solo. Hai tre strade: aprire una casella a pagamento, farla inviare da qualcuno che ne ha una con una tua delega scritta, oppure affidarti a un servizio che la invia per te. Se ti serve per un solo invio, per esempio una disdetta, l'ultima è di solito la più rapida.</p>\n<h2>Perché un'e-mail normale non basta</h2>\n<p>Il valore legale della PEC viene dalle due ricevute rilasciate dai gestori: la <strong>ricevuta di accettazione</strong>, che prova l'invio, e la <strong>ricevuta di avvenuta consegna</strong>, che prova l'arrivo nella casella del destinatario. Queste ricevute esistono solo se il messaggio parte da una casella PEC. Un'e-mail normale inviata a un indirizzo PEC non prova né la data né la consegna, e alcuni operatori la respingono.</p>\n<h2>Le opzioni reali</h2>\n<ol><li><strong>Aprire una casella PEC tua.</strong> I gestori accreditati da AgID offrono caselle base a pochi euro l'anno, IVA esclusa. Serve un'identificazione e qualche giorno di attivazione, e la casella si rinnova ogni anno. Conviene se la userai spesso. Alcuni gestori offrono un periodo di prova: ne parliamo nella guida sulla <a href=\"/guide/pec-gratuita/\">PEC gratuita</a>.</li>\n<li><strong>Farla inviare da qualcuno che ha una PEC.</strong> Un familiare, un professionista come il commercialista o l'avvocato, oppure un CAF o un patronato per le pratiche che seguono già per te. Prepara una delega scritta e firmata, con la copia del tuo documento d'identità: senza, il destinatario può contestare che la richiesta non arriva dal titolare del contratto. Le ricevute arrivano nella casella di chi invia, quindi fattele girare e conservale.</li>\n<li><strong>Un servizio online che la invia per te.</strong> Gli mandi la lettera firmata, la delega e il documento: il servizio invia la PEC dalla propria casella e ti inoltra le ricevute. È pensato per chi ha un solo invio da fare. Prima di scegliere controlla il prezzo totale, i tempi e che ti vengano girate entrambe le ricevute.</li></ol>\n<p>Se non ti serve per forza una PEC, resta la raccomandata A/R, che ha lo stesso valore di prova e oggi si può spedire anche da casa: vedi la guida alla <a href=\"/guide/raccomandata-online/\">raccomandata online</a>.</p>\n<h2>Te la inviamo noi via PEC, 7,90 €</h2>\n<p>Se devi inviare una disdetta a un operatore, possiamo farlo noi al posto tuo. Cosa ricevi:</p>\n<ul><li>la PEC inviata all'indirizzo verificato dell'operatore, a tuo nome e con la tua delega, con la lettera firmata e il documento in allegato;</li>\n<li>le <strong>ricevute di accettazione e di consegna</strong> nella tua e-mail, entro 2 giorni lavorativi dal ricevimento dei documenti;</li>\n<li>il seguito della pratica: ti inoltriamo ogni risposta dell'operatore e, se chiede un'integrazione, ritrasmettiamo senza costi, fino alla conferma;</li>\n<li>il rimborso completo se la PEC non viene consegnata.</li></ul>\n<p>Come funziona: paghi su Stripe, ricevi un'e-mail con il modulo per i dati della lettera, la firma e il documento, poi inviamo la PEC e ti giriamo le ricevute. Prezzo di lancio 7,90 € fino al 30 novembre 2026, poi 9,90 €, una tantum e senza abbonamento.</p>\n<p>Siamo un servizio privato, non un gestore PEC: la PEC parte dalla nostra casella e non ti apriamo una casella a tuo nome. Alcuni operatori accettano solo comunicazioni firmate digitalmente o inviate dalla casella PEC del titolare: in quei casi te lo diciamo prima dell'ordine e non accettiamo l'incarico. I dettagli sono nei <a href=\"/termini/\">termini del servizio</a>.</p>\n<div class=\"ctabar\"><span><b>Ti serve una sola PEC, per una disdetta?</b> La inviamo noi all'indirizzo verificato dell'operatore, con le ricevute di accettazione e consegna nella tua e-mail. 7,90 € una tantum.</span><a class=\"btn shine\" href=\"https://buy.stripe.com/14AcN41JJ3oBcFB1kI2B200?locale=it&client_reference_id=guida-inviare-pec-senza-casella\" rel=\"nofollow\" data-pec>Invia via PEC, 7,90 € →</a></div>\n<h2>Domande frequenti</h2>\n<p><strong>Posso inviare una PEC da Gmail o da un'altra e-mail normale?</strong><br>No. Il messaggio può arrivare, ma senza le ricevute del gestore non ha il valore di una PEC.</p>\n<p><strong>Una PEC inviata da un'altra persona vale per la mia disdetta?</strong><br>Le ricevute provano la data e la consegna del messaggio. Perché l'operatore accetti una disdetta inviata da un'altra casella servono di solito la lettera firmata dall'intestatario, la delega e la copia del documento d'identità: per questo vanno sempre allegati.</p>\n<p><strong>Dove trovo l'indirizzo PEC giusto dell'operatore?</strong><br>Nella sua scheda: cercalo nelle <a href=\"/#cerca\">nostre schede verificate</a>, ognuna con la fonte e la data di verifica e con il modulo di disdetta da scaricare.</p>\n<p class=\"src\">Fonti: <a href=\"https://www.agid.gov.it/it/piattaforme/posta-elettronica-certificata\" target=\"_blank\" rel=\"noopener nofollow\">AgID, posta elettronica certificata e gestori accreditati</a> · <a href=\"https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-03-07;82~art48\" target=\"_blank\" rel=\"noopener nofollow\">Codice dell'amministrazione digitale, art. 48</a>. Le condizioni dei gestori possono cambiare: verifica sempre sul sito ufficiale.</p>\n"
+},
+{
+"slug": "fac-simile-lettera-disdetta",
+"pubblica_dal": "2026-11-28",
+"title": "Fac simile lettera di disdetta: modello gratis (2026)",
+"h1": "Lettera di disdetta: fac simile e come scriverla",
+"desc": "Modello gratuito di lettera di disdetta per abbonamenti e contratti: cosa scrivere, preavviso per settore, a chi inviarla e come provare la data.",
+"cats": ["telefonia", "tv-streaming", "energia", "assicurazioni", "palestre", "altri-servizi"],
+"body": """
+<p class="lead">Per disdire un abbonamento o un contratto non servono formule speciali. Servono tre cose: i dati giusti, una richiesta chiara e una prova della data in cui l'azienda l'ha ricevuta. Qui trovi un modello generico da copiare, valido per la maggior parte dei contratti, e le regole che cambiano da un settore all'altro.</p>
+<h2>Disdetta, recesso, ripensamento: che differenza c'è</h2>
+<p>Nel linguaggio di tutti i giorni sono quasi sinonimi, ma nei contratti indicano cose diverse:</p>
+<ul><li><strong>Disdetta</strong>: comunichi che non vuoi rinnovare il contratto alla sua scadenza. È tipica delle polizze e degli abbonamenti con tacito rinnovo.</li>
+<li><strong>Recesso</strong>: chiudi il contratto prima della scadenza, quando la legge o il contratto te lo permettono. Per telefono, internet e pay TV, per esempio, è sempre possibile.</li>
+<li><strong>Ripensamento</strong>: è il recesso entro 14 giorni da un contratto firmato online, al telefono o fuori dai negozi, senza dover dare motivazioni. Ne parliamo nella guida al <a href="/guide/recesso-entro-14-giorni/">recesso entro 14 giorni</a>.</li></ul>
+<p>Se non sei sicuro di quale sia il tuo caso, nella lettera puoi scrivere «disdetta e recesso»: la richiesta resta chiara in entrambe le situazioni.</p>
+<h2>Cosa deve contenere la lettera</h2>
+<ul><li><strong>I dati dell'intestatario</strong>: nome e cognome, codice fiscale, indirizzo di residenza. Deve scrivere chi ha firmato il contratto, non un familiare.</li>
+<li><strong>I riferimenti del contratto</strong>: codice cliente, numero di contratto, numero di linea per il telefono, codice POD o PDR per luce e gas, numero di polizza per le assicurazioni. Li trovi in bolletta, nell'area clienti o sul contratto.</li>
+<li><strong>Una richiesta esplicita</strong>: una frase semplice come «comunico la disdetta del contratto». Evita giri di parole o lamentele: se hai un problema da contestare, mandalo in un reclamo a parte.</li>
+<li><strong>Da quando vale</strong>: alla prossima scadenza, oppure il prima possibile nel rispetto del preavviso.</li>
+<li><strong>Lo stop agli addebiti</strong> successivi alla chiusura, e la richiesta di una conferma scritta.</li>
+<li><strong>Firma e copia del documento d'identità</strong>: senza firma l'azienda può contestare che la richiesta venga davvero da te.</li></ul>
+<h2>Fac simile di lettera di disdetta</h2>
+<div class="guide-letter"><p>Spett.le [Nome dell'azienda]<br>[Indirizzo PEC o postale indicato per le disdette]</p>
+<p><strong>Oggetto: disdetta e recesso dal contratto n. [numero], codice cliente [codice]</strong></p>
+<p>Il/La sottoscritto/a [nome e cognome], nato/a a [luogo] il [data], codice fiscale [codice], residente in [indirizzo], intestatario/a del contratto n. [numero] relativo a [servizio: per esempio linea telefonica n. ..., abbonamento ..., fornitura presso ...], comunica con la presente la propria volontà di disdire e recedere dal contratto [alla prossima scadenza del ... / nel rispetto del preavviso previsto dal contratto e dalla legge].</p>
+<p>Chiede di cessare il servizio e ogni addebito successivo alla data di efficacia della disdetta e di inviare conferma scritta della cessazione all'indirizzo [e-mail o PEC], indicando gli eventuali importi ancora dovuti e le modalità di restituzione di apparati in comodato.</p>
+<p>Si allega copia del documento d'identità.</p>
+<p>[Luogo e data]<br>[Firma]</p></div>
+<p>Per molti operatori trovi la lettera già compilata con l'indirizzo giusto nella <a href="/#cerca">scheda dell'operatore</a>. Per le polizze c'è un modello dedicato nel <a href="/guide/fac-simile-disdetta-assicurazione/">fac simile di disdetta assicurazione</a>.</p>
+<h2>Il preavviso: le regole per settore</h2>
+<table><thead><tr><th>Contratto</th><th>Cosa dice la regola</th></tr></thead><tbody>
+<tr><td>Telefono, internet, pay TV</td><td>Puoi recedere quando vuoi. Il preavviso non può superare 30 giorni e le spese di uscita devono essere giustificate dai costi reali dell'operatore (D.L. 7/2007, art. 1, comma 3). Dettagli nella guida alla <a href="/guide/legge-bersani-disdetta/">legge Bersani</a>.</td></tr>
+<tr><td>Conto corrente e altri contratti bancari a tempo indeterminato</td><td>Puoi recedere in ogni momento, senza penalità e senza spese (art. 120-bis del Testo unico bancario).</td></tr>
+<tr><td>Contratti firmati online, al telefono o fuori dai negozi</td><td>Hai 14 giorni per ripensarci senza motivazione. Diventano 30 se il contratto è nato da una visita non richiesta a casa tua (art. 52 del Codice del consumo).</td></tr>
+<tr><td>Polizze, palestre, riviste e altri abbonamenti</td><td>Vale il preavviso scritto nel contratto. Con il tacito rinnovo conta il giorno in cui l'azienda riceve la disdetta: se arriva tardi, paghi un altro periodo.</td></tr></tbody></table>
+<p><strong>Calcola entro quando inviarla:</strong></p>
+<form class="dl" onsubmit="return calcScad(this,+this.g.value)"><label for="dl-g">Data di scadenza del contratto</label><div class="dlrow"><input type="date" id="dl-g" name="d" required><select name="g" aria-label="Giorni di preavviso"><option value="30" selected>30 giorni di preavviso</option><option value="60">60 giorni di preavviso</option><option value="15">15 giorni di preavviso</option></select><button class="btn sec" type="submit">Calcola</button></div><p class="dlout" aria-live="polite"></p></form>
+<h2>Come inviarla per avere una prova</h2>
+<ul><li><strong>PEC</strong>, se l'azienda pubblica un indirizzo PEC per le disdette: arriva in pochi secondi e le ricevute provano invio e consegna. Come si fa, passo per passo, nella guida su <a href="/guide/come-inviare-una-pec/">come inviare una PEC</a>.</li>
+<li><strong>Raccomandata A/R</strong>, se l'azienda chiede la posta o non ha una PEC. Si può spedire anche da casa: vedi la <a href="/guide/raccomandata-online/">raccomandata online</a>.</li>
+<li><strong>Area clienti o modulo online</strong>, se l'azienda lo prevede: salva il numero della pratica e uno screenshot della conferma.</li></ul>
+<p>Evita l'e-mail normale e la telefonata senza conferma scritta: in caso di contestazione non hai modo di provare la data. Se sei indeciso, leggi <a href="/guide/pec-o-raccomandata/">PEC o raccomandata</a>.</p>
+<h2>Gli errori più comuni</h2>
+<ul><li><strong>L'indirizzo sbagliato.</strong> Molte aziende hanno indirizzi diversi per reclami e per disdette: usa quello indicato per le disdette.</li>
+<li><strong>Inviare all'ultimo giorno.</strong> Con la raccomandata conta di solito la data di arrivo, non quella di spedizione.</li>
+<li><strong>Dimenticare modem e decoder.</strong> Se non li restituisci nei tempi indicati, possono arrivare addebiti: vedi la guida sulla <a href="/guide/restituzione-modem-decoder/">restituzione di modem e decoder</a>.</li>
+<li><strong>Bloccare i pagamenti troppo presto.</strong> Gli importi dovuti fino alla data di chiusura restano a tuo carico: interrompere l'addebito prima può farti risultare moroso.</li>
+<li><strong>Disdire per un'altra persona senza titolo.</strong> Se l'intestatario è morto, servono documenti specifici: vedi la <a href="/guide/disdetta-per-decesso/">disdetta per decesso</a>.</li></ul>
+<div class="ctabar"><span><b>Non hai una PEC?</b> Inviamo noi la tua lettera di disdetta all'indirizzo PEC verificato dell'operatore, a tuo nome e con la tua delega, con le ricevute di accettazione e consegna nella tua e-mail. 7,90 € una tantum.</span><a class="btn shine" href="https://buy.stripe.com/14AcN41JJ3oBcFB1kI2B200?locale=it&client_reference_id=guida-fac-simile-lettera-disdetta" rel="nofollow" data-pec>Invia via PEC, 7,90 € →</a></div>
+<h2>Domande frequenti</h2>
+<p><strong>Serve per forza il modulo dell'azienda?</strong><br>Di solito no: salvo che il contratto preveda una forma particolare, basta una comunicazione scritta, chiara e firmata. Se l'azienda mette a disposizione un modulo, usarlo può rendere la pratica più rapida.</p>
+<p><strong>Quanto tempo devo conservare le ricevute?</strong><br>Almeno finché non ricevi la conferma di chiusura e l'ultima fattura corretta. Meglio ancora tenerle più a lungo: se arrivano addebiti dopo mesi, sono la tua prova.</p>
+<p><strong>E se l'azienda non risponde o continua ad addebitare?</strong><br>Manda un reclamo scritto con la ricevuta della disdetta e, se serve, avvia una conciliazione gratuita. Tutti i passaggi sono nella guida su <a href="/guide/operatore-non-risponde-disdetta/">cosa fare se l'operatore ignora la disdetta</a>.</p>
+<p class="src">Fonti, consultate il 28 novembre 2026: <a href="https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2007-01-31;7~art1" target="_blank" rel="noopener nofollow">D.L. 7/2007, art. 1</a> · <a href="https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1993-09-01;385~art120bis" target="_blank" rel="noopener nofollow">Testo unico bancario, art. 120-bis</a> · <a href="https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art52" target="_blank" rel="noopener nofollow">Codice del consumo, art. 52</a> · <a href="https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-03-07;82~art48" target="_blank" rel="noopener nofollow">Codice dell'amministrazione digitale, art. 48</a>. Il modello è un esempio da adattare: in caso di dubbio fa fede il tuo contratto.</p>
+"""
+},
+{
+"slug": "abbonamenti-indesiderati-sim",
+"pubblica_dal": "2026-11-28",
+"title": "Abbonamenti indesiderati sulla SIM: come bloccarli (2026)",
+"h1": "Abbonamenti indesiderati sul telefono: come disattivarli e bloccarli",
+"desc": "Credito che sparisce per servizi premium mai chiesti? Come trovarli, disattivarli, attivare il blocco previsto da AGCOM e chiedere il rimborso.",
+"cats": ["telefonia"],
+"body": """
+<p class="lead">Il credito della SIM cala senza motivo, oppure in fattura compaiono voci come «servizi a contenuto digitale», «servizi premium» o «VAS»? Probabilmente è attivo un abbonamento che non hai chiesto in modo consapevole. Dal 2021 le regole dell'AGCOM rendono queste attivazioni molto più difficili, ma capita ancora. Ecco come trovarli, fermarli e chiedere indietro i soldi.</p>
+<h2>Cosa sono i servizi premium in abbonamento</h2>
+<p>Sono contenuti digitali, come giochi, video, oroscopi, notizie o app, pagati con il credito telefonico o in fattura invece che con una carta. Possono essere attivati in tre modi:</p>
+<ul><li>con un <strong>SMS</strong> a un numero che inizia per 4, per esempio 48xxxxx o 47xxxxx;</li>
+<li>da una <strong>pagina web</strong> aperta con la connessione dati del telefono;</li>
+<li>da un'<strong>app scaricata dagli store</strong> di Apple o Google, se come metodo di pagamento è stato scelto il credito telefonico.</li></ul>
+<p>Nel caso degli abbonamenti l'addebito si ripete in automatico, ogni giorno, ogni settimana o ogni mese, finché non lo disattivi.</p>
+<h2>Cosa prevedono le regole AGCOM</h2>
+<p>Con la delibera 10/21/CONS, l'AGCOM ha introdotto due protezioni per tutti i servizi premium in abbonamento, sia via SMS e MMS sia tramite connessione dati:</p>
+<ul><li><strong>Un blocco di default</strong> (il cosiddetto barring). Sulle nuove SIM è attivo fin dall'inizio. Sulle SIM già esistenti è scattato dopo un SMS informativo, se entro 30 giorni il cliente non aveva chiesto diversamente.</li>
+<li><strong>Un consenso che si può provare.</strong> Per attivare un abbonamento da una pagina web bisogna inserire il proprio numero e poi un codice OTP di almeno cinque cifre ricevuto via SMS, digitandolo a mano. Il prezzo e la frequenza dell'addebito devono comparire accanto al pulsante di conferma. Dopo l'attivazione arriva un SMS gratuito di conferma.</li></ul>
+<p>Il blocco si toglie solo con una tua richiesta esplicita. Ogni volta che chiedi di toglierlo o di rimetterlo, l'operatore deve mandarti un SMS che conferma la tua scelta. Gli operatori devono anche pubblicare sul proprio sito una pagina dedicata al blocco e permettere, dall'app e dall'area clienti, di scegliere gratis quali categorie di servizi bloccare.</p>
+<p>Restano fuori dal blocco alcuni servizi via SMS di uso comune: televoto, donazioni solidali e a partiti politici, servizi bancari, biglietti per il trasporto pubblico e per i parcheggi, servizi postali e di posta elettronica certificata.</p>
+<h2>Come scoprire se hai abbonamenti attivi</h2>
+<ol><li><strong>Guarda il dettaglio dei costi</strong> nell'app o nell'area clienti del tuo operatore. Cerca voci come «contenuti digitali», «premium», «VAS» o il nome di un fornitore che non conosci.</li>
+<li><strong>Cerca tra gli SMS</strong> un messaggio di conferma di attivazione: per le regole AGCOM deve arrivarne uno a ogni nuovo abbonamento.</li>
+<li><strong>Controlla gli abbonamenti negli store</strong> di Google Play e App Store, se hai pagato app con il credito. Per Apple trovi i passaggi nella scheda <a href="/disdetta-apple-abbonamenti/">abbonamenti Apple</a>, per lo spazio Google nella scheda <a href="/disdetta-google-one/">Google One</a>.</li>
+<li><strong>Chiedi al servizio clienti</strong> l'elenco dei servizi a pagamento attivi sulla tua linea. I contatti sono nelle schede di <a href="/disdetta-tim/">TIM</a>, <a href="/disdetta-vodafone/">Vodafone</a>, <a href="/disdetta-windtre/">WindTre</a>, <a href="/disdetta-iliad/">Iliad</a>, <a href="/disdetta-ho-mobile/">ho. Mobile</a> e <a href="/disdetta-very-mobile/">Very Mobile</a>.</li></ol>
+<h2>Come disattivarli e rimettere il blocco</h2>
+<ol><li><strong>Disattiva l'abbonamento</strong> dall'app o dall'area clienti dell'operatore, oppure chiedilo al servizio clienti. Per un'app pagata tramite lo store, annulla l'abbonamento dalla sezione abbonamenti dello store.</li>
+<li><strong>Rimetti il blocco</strong> su tutte le categorie di servizi premium, dall'app, dall'area clienti o tramite il servizio clienti. È gratuito, e l'operatore deve confermarti la scelta con un SMS.</li>
+<li><strong>Conserva le prove</strong>: screenshot dei costi, SMS ricevuti, numero della pratica. Ti serviranno per chiedere il rimborso.</li></ol>
+<p>Se ti serve comprare app con il credito, puoi lasciare il blocco solo sui servizi che non usi. TIM, per esempio, indica che per usare il credito come strumento di pagamento il cliente deve prima completare un'apposita procedura di abilitazione.</p>
+<h2>Come chiedere il rimborso</h2>
+<p>Il Codice del consumo (art. 66-quinquies) stabilisce che il consumatore non deve pagare nulla per servizi o contenuti digitali che non ha richiesto, e che il suo silenzio non vale come consenso. Se non hai dato un consenso valido, puoi chiedere la restituzione di quanto addebitato.</p>
+<ol><li><strong>Invia un reclamo scritto all'operatore</strong>: è lui che ha scalato il credito o emesso la fattura. Chiedi la disattivazione, il rimborso e la prova del consenso, cioè data, ora e modalità di attivazione. Per i servizi forniti direttamente da TIM, l'operatore indica anche l'SMS gratuito al 119 con il testo «reclamo servizi VAS non richiesti».</li>
+<li><strong>Usa un canale che lascia traccia</strong>, come la PEC o la raccomandata A/R: l'indirizzo è nella scheda del tuo operatore.</li>
+<li><strong>Se non rispondono o rifiutano</strong>, puoi avviare una conciliazione gratuita sulla piattaforma ConciliaWeb dell'AGCOM. I passaggi sono nella guida su <a href="/guide/operatore-non-risponde-disdetta/">reclamo e conciliazione</a>.</li></ol>
+<h2>Modello di reclamo</h2>
+<div class="guide-letter"><p>Spett.le [Nome dell'operatore]<br>[Indirizzo PEC o postale]</p>
+<p><strong>Oggetto: reclamo per servizi premium non richiesti, linea n. [numero]</strong></p>
+<p>Il/La sottoscritto/a [nome e cognome], codice fiscale [codice], titolare della linea n. [numero], contesta gli addebiti per servizi a contenuto digitale in abbonamento rilevati dal [data], per un totale di [importo] euro, che dichiara di non aver mai richiesto.</p>
+<p>Chiede la disattivazione immediata di ogni servizio premium attivo sulla linea, l'attivazione del blocco su tutte le categorie di servizi premium, il rimborso degli importi addebitati ai sensi dell'art. 66-quinquies del Codice del consumo e copia della prova del consenso prevista dalla delibera AGCOM 10/21/CONS.</p>
+<p>Chiede risposta scritta all'indirizzo [e-mail o PEC]. Si allega copia del documento d'identità.</p>
+<p>[Luogo e data]<br>[Firma]</p></div>
+<div class="ctabar"><span><b>Vuoi una prova certa della data del reclamo?</b> Lo inviamo noi via PEC all'operatore, a tuo nome e con la tua delega, con ricevuta di consegna nella tua e-mail. 7,90 €.</span><a class="btn shine" href="https://buy.stripe.com/14AcN41JJ3oBcFB1kI2B200?locale=it&client_reference_id=guida-abbonamenti-indesiderati-sim" rel="nofollow" data-pec>Invia via PEC, 7,90 € →</a></div>
+<h2>Domande frequenti</h2>
+<p><strong>Con il blocco attivo posso ancora pagare il parcheggio o il biglietto del bus via SMS?</strong><br>Sì. Il mobile ticketing per il trasporto pubblico e i parcheggi è escluso dal blocco, come il televoto e le donazioni solidali.</p>
+<p><strong>Il blocco ferma anche gli abbonamenti già attivi?</strong><br>Secondo la delibera AGCOM il blocco impedisce sia l'attivazione di nuovi servizi premium sia l'uso di quelli già attivi. Controlla comunque il dettaglio dei costi nei giorni successivi.</p>
+<p><strong>Devo disdire la SIM o cambiare operatore?</strong><br>Non serve: basta disattivare l'abbonamento e rimettere il blocco. Se vuoi comunque cambiare o chiudere la linea, trovi indirizzi e lettera pronta nelle <a href="/telefonia/">schede della telefonia</a>.</p>
+<p class="src">Fonti, consultate il 28 novembre 2026: <a href="https://www.agcom.it/sites/default/files/migration/delibera/Delibera%2010-21-CONS.pdf" target="_blank" rel="noopener nofollow">AGCOM, delibera 10/21/CONS</a> · <a href="https://www.agcom.it/sites/default/files/migration/article/Comunicato%20stampa%2005-02-2021.pdf" target="_blank" rel="noopener nofollow">AGCOM, comunicato del 5 febbraio 2021</a> · <a href="https://www.tim.it/assistenza/costi-e-pagamenti/servizi-premium" target="_blank" rel="noopener nofollow">TIM, servizi a contenuto digitale</a> · <a href="https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art66quinquies" target="_blank" rel="noopener nofollow">Codice del consumo, art. 66-quinquies</a>. Le condizioni possono cambiare: verifica sempre sul sito ufficiale del tuo operatore.</p>
+"""
 },
 ]
