@@ -700,7 +700,14 @@ def brand_page(b, peers):
     if b.get("indirizzo_postale"): facts.append(("Raccomandata A/R", E(b["indirizzo_postale"])))
     if b.get("preavviso"): facts.append(("Preavviso", E(b["preavviso"])))
     if b.get("costi"): facts.append(("Costi", E(b["costi"])))
-    if b.get("modulo"): facts.append(("Modulo ufficiale", f'<a href="{E(b["modulo"])}" rel="nofollow noopener" target="_blank">scarica il modulo di {E(n)}</a>'))
+    if b.get("modulo"):  # le champ peut contenir un lien, plusieurs liens ou une simple phrase
+        mu = b["modulo"].strip()
+        mlk = [mu.replace(" ", "%20")] if re.fullmatch(r"https?://[^()·]+\.pdf", mu) else re.findall(r"https?://[^\s()·]+", mu)
+        if len(mlk) == 1: facts.append(("Modulo ufficiale", f'<a href="{E(mlk[0])}" rel="nofollow noopener" target="_blank">scarica il modulo di {E(n)}</a>'))
+        elif mlk:
+            mno = re.findall(r"\(([^)]*)\)", mu)
+            facts.append(("Moduli ufficiali", " · ".join(f'<a href="{E(x)}" rel="nofollow noopener" target="_blank">{E(mno[i] if i < len(mno) else "modulo")}</a>' for i, x in enumerate(mlk))))
+        else: facts.append(("Modulo ufficiale", E(mu)))
     facts.append(("Verificato il", f'{data_it(b["data_verifica"])} <span class="badge">{"fonte ufficiale" if b.get("affidabilita") == "ufficiale" else "fonte secondaria"}</span>'))
     dl = "".join(f"<dt>{k}</dt><dd>{v}</dd>" for k, v in facts)
     canali = "".join(f"<li>{E(c)}</li>" for c in b.get("canali", []))
